@@ -1,4 +1,4 @@
-# security-ci-demo
+# security-ci-pipeline
 
 A security audit pipeline for GitHub Actions, attached to a deliberately small Rust project.
 The Rust code is not the point: the workflow is.

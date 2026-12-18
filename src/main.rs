@@ -18,7 +18,7 @@ fn summarize(text: &str) -> Result<String, serde_json::Error> {
 
 fn main() -> ExitCode {
     let Some(path) = env::args().nth(1) else {
-        eprintln!("usage: security-ci-demo <config.json>");
+        eprintln!("usage: security-ci-pipeline <config.json>");
         return ExitCode::from(2);
     };
     let text = match fs::read_to_string(&path) {

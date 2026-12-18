@@ -33,7 +33,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "security-ci-demo"
+name = "security-ci-pipeline"
 version = "0.1.0"
 dependencies = [
  "serde",
