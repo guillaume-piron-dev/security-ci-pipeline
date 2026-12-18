@@ -83,7 +83,6 @@ jobs:
   rust-audit:
     name: Rust advisories (cargo-audit)
     runs-on: ubuntu-latest
-    if: ${{ hashFiles('**/Cargo.lock') != '' }}
     permissions:
       contents: read
       checks: write
@@ -92,5 +91,6 @@ jobs:
         with:
           persist-credentials: false
       - uses: rustsec/audit-check@69366f33c96575abad1ee0dba8212993eecbe998 # v2.0.0
+        if: ${{ hashFiles('**/Cargo.lock') != '' }}
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
